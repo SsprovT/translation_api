@@ -5,7 +5,7 @@ from utils import translate
 
 
 app = FastAPI()
-origins = [ "0.0.0.0/0" ]
+origins = [ 'localhost:5500','http:127.0.0.1:5500' ]
 
 app.add_middleware(
     CORSMiddleware,
